@@ -1,1 +1,2 @@
-Welcome to the ha-linky wiki!
+Bienvenue dans le wiki de HA Linky !
+
