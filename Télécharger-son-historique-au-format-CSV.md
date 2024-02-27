@@ -1,0 +1,2 @@
+- Connectez-vous à votre espace client Enedis
+- Rendez-vous dans l'onglet [Suivre mes mesures](https://mon-compte-particulier.enedis.fr/suivi-de-mesures/)
