@@ -1,3 +1,9 @@
+> [!IMPORTANT]  
+> Il semblerait qu'Enedis ait supprimé la fonctionnalité d'export CSV. Rendez-vous sur [l'issue #99](https://github.com/bokub/ha-linky/issues/99) pour en discuter ou obtenir plus d'informations
+
+________
+
+
 - Connectez-vous à votre espace client Enedis
 - Rendez-vous dans l'onglet [Suivre mes mesures](https://mon-compte-particulier.enedis.fr/suivi-de-mesures/)
 
