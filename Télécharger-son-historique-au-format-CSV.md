@@ -1,7 +1,7 @@
 
 <img align="right" src="https://github.com/user-attachments/assets/d66e5bfb-0c75-4c31-a5af-cca17f4961c7" width="350"/>
 
-<br/><br/>
+<br/>
 
 1. Ouvrez un navigateur Google Chrome et installez mon extension [Conso Downloader](https://chromewebstore.google.com/detail/conso-downloader/geldaniiglcfekimaghpdiiabjaflllp)
 2. Rendez-vous sur votre espace client Enedis, dans la section [Suivre ma consommation](https://mon-compte-particulier.enedis.fr/visualiser-vos-mesures-consommation)
