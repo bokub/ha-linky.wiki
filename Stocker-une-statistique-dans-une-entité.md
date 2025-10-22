@@ -8,7 +8,7 @@ Créer ou remplir des sensors et des cartes **n'a jamais été la vocation** de 
 
 Cependant, si vous tenez absolument à synchroniser vos statistiques dans une entité, sachez qu'il est possible de le faire vous-même simplement, en utilisant **uniquement des fonctionnalités natives** de Home Assistant
 
-**N.B**: Ceci n'est pas un guide mais uniquement un **exemple** de ce qu'il est possible de faire avec Home Assistant. Utilisez-le comme une inspiration pour créer vos propres solutions.
+**N.B**: Ceci n'est pas un tutoriel exhaustif, mais uniquement un **exemple** de ce qu'il est possible de faire avec Home Assistant. Utilisez-le comme une inspiration pour créer vos propres solutions.
 
 ____
 
