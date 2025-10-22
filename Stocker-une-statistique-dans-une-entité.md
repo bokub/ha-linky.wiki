@@ -2,7 +2,7 @@ La raison d'être de HA Linky a toujours été la synchronisation de données En
 
 Les **statistiques** sont en effet parfaitement adaptées à cet usage, bien plus qu'une qu'une **entité** (un sensor par exemple): une statistique est une série de valeurs associées à des intervalles de temps, contrairement aux entités qui ont simplement une valeur **courante** et un historique de valeurs passées, sans notion d'intervalle.
 
-Cependant, vous êtes nombreux ([#5](https://github.com/bokub/ha-linky/issues/5), [#119](https://github.com/bokub/ha-linky/issues/119), [#128](https://github.com/bokub/ha-linky/issues/128), [#147](https://github.com/bokub/ha-linky/issues/147)...),  à me réclamer régulièrement une synchronisation entre données Enedis et diverses entités qui vous semblent pertinentes (consommation de la veille, consommation du mois en cours, consommation de la semaine dernière, etc...), mais qui sont spécifiques à vos usages personnels (afficher des cartes dans des dashboards, faire des calculs, vérifier des données).
+Cependant, vous êtes nombreux ([#119](https://github.com/bokub/ha-linky/issues/119), [#128](https://github.com/bokub/ha-linky/issues/128), [#147](https://github.com/bokub/ha-linky/issues/147)...),  à me réclamer régulièrement une synchronisation entre données Enedis et diverses entités qui vous semblent pertinentes (consommation de la veille, consommation du mois en cours, consommation de la semaine dernière, etc...), mais qui sont spécifiques à vos usages personnels (afficher des cartes dans des dashboards, faire des calculs, vérifier des données).
 
 Créer ou remplir des sensors et des cartes **n'a jamais été la vocation** de HA Linky
 
