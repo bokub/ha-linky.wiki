@@ -62,6 +62,6 @@ mode: single
 
 3. Voilà, c'est fini, c'est aussi simple que ça
 
-On peut voir sur la courbe qu'à 7:30, la valeur est passée à 8023 Wh, soit ~ 8kWh
+On peut voir sur ma courbe qu'à 7:30, la valeur est passée automatiquement à **8023 Wh**, soit environ **8 kWh**
 
 <img width="400" alt="2025-10-22_14-55" src="https://github.com/user-attachments/assets/da275acc-a460-4428-ba7a-f1e9d8a3a90c" />
