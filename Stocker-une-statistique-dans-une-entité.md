@@ -42,7 +42,8 @@ actions:
     data:
       statistic_ids:
         - linky:1122334455 # Mon PRM
-      start_time: "{{ (now() - timedelta(hours=24)).replace(hour=0, minute=0, second=0, microsecond=0) }}" # Début: hier à 00:00
+      # Début: hier à 00:00
+      start_time: "{{ (now() - timedelta(hours=24)).replace(hour=0, minute=0, second=0, microsecond=0) }}"
       types:
         - change # Je récupère la variation
       period: day # Je groupe par jour
