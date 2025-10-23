@@ -51,7 +51,7 @@ actions:
 
   # Action n°2: Je stocke mon résultat dans mon input_number
   - data:
-      # Je prend le premier point [0], qui correspond au changement sur un jour: celui d'hier
+      # Je prend le premier point [0], qui correspond à la variation sur un jour (hier)
       value: "{{ result.statistics['linky:1122334455'][0].change }}" 
     action: input_number.set_value
     target:
