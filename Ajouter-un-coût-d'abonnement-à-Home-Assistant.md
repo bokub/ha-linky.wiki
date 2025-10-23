@@ -1,6 +1,6 @@
 Bien que la vocation de HA Linky soit uniquement de synchroniser des données d'énergie depuis Enedis, vous êtes nombreux à avoir à réclamé l'ajout d'un "coût d'abonnement" à mon add-on.
 
-Je comprend l'envie d'avoir une idée du coût global votre électricité, mais **ce n'est pas à HA Linky de résoudre ce problème**.
+Je comprends l'envie d'avoir une idée du coût global votre électricité, mais **ce n'est pas à HA Linky de résoudre ce problème**.
 
 Dans cette page, je vais vous montrer comment j'ai fait pour rajouter un abonnement à mon tableau de bord énergie en tant qu'entité séparée, en utilisant **uniquement des fonctionnalités natives** de Home Assistant
 
