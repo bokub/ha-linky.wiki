@@ -4,9 +4,9 @@ Les **statistiques** sont en effet parfaitement adaptées à cet usage, bien plu
 
 Cependant, vous êtes nombreux ([#119](https://github.com/bokub/ha-linky/issues/119), [#128](https://github.com/bokub/ha-linky/issues/128), [#147](https://github.com/bokub/ha-linky/issues/147)...),  à me demander régulièrement une synchronisation entre données Enedis et diverses entités qui vous semblent pertinentes (consommation de la veille, consommation du mois en cours, consommation de la semaine dernière, etc...), mais qui sont spécifiques à vos usages personnels (afficher des cartes dans des dashboards, faire des calculs, vérifier des données).
 
-Créer ou remplir des sensors et des cartes **n'a jamais été la vocation** de HA Linky
+Créer ou alimenter des entités et afficher des cartes **ne font pas partie** des objectifs de HA Linky, dont la responsabilité se limite à l'import de données brutes.
 
-Cependant, si vous tenez absolument à synchroniser vos statistiques dans une entité, sachez qu'il est possible de le faire vous-même simplement, en utilisant **uniquement des fonctionnalités natives** de Home Assistant
+Cependant, si vous tenez absolument à synchroniser vos statistiques dans une entité, sachez qu'il est possible de le faire **vous-même** simplement, en utilisant **des fonctionnalités natives** de Home Assistant
 
 **N.B**: Ceci n'est pas un tutoriel exhaustif, mais uniquement un **exemple** de ce qu'il est possible de faire avec Home Assistant. Utilisez-le comme une inspiration pour créer vos propres solutions.
 
