@@ -4,7 +4,7 @@ Je comprends l'envie d'avoir une idée du coût global votre électricité, mais
 
 Dans cette page, je vais vous montrer comment j'ai fait pour rajouter un abonnement à mon tableau de bord énergie en tant qu'entité séparée, en utilisant **uniquement des fonctionnalités natives** de Home Assistant
 
-**N.B**: Il s'agit uniquement d'un **exemple** de ce qu'il est possible de faire avec Home Assistant, utilisez-le comme inspiration pour créer vos propres solutions.
+**N.B**: Il ne s'agit pas d'un tutoriel, mais d'un **exemple** de ce qu'il est possible de faire avec Home Assistant, utilisez-le comme inspiration pour créer vos propres solutions.
 
 ## Création d'entrées
 
