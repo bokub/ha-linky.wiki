@@ -67,7 +67,7 @@ Autre exemple: pour augmenter le coût de 0,65 € tous les jours à 2h du matin
 
 ```yaml
 triggers:
-  - at: "00:01:00"
+  - at: "00:02:00"
     trigger: time
 conditions: []
 actions:
