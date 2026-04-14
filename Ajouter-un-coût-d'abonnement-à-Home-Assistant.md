@@ -1,4 +1,4 @@
-Bien que la vocation de HA Linky soit **uniquement** de synchroniser des données d'énergie depuis Enedis, vous êtes nombreux à avoir à réclamé l'ajout d'un "coût d'abonnement" à mon add-on.
+Bien que la vocation de HA Linky soit **uniquement** de synchroniser des données d'énergie depuis Enedis, vous êtes nombreux à avoir à réclamé l'ajout d'un "coût d'abonnement" à mon app.
 
 Je comprends l'envie d'avoir une idée du coût global votre électricité, mais **ce n'est pas à HA Linky de résoudre ce problème**.
 
